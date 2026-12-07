@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # LexGH
 
 AI-powered business compliance guide for Ghanaian entrepreneurs and SMEs.
@@ -110,4 +110,3 @@ xAI retired the old Live Search (`search_parameters`) API. LexGH uses the curren
 approach: the **Responses API** (`client.responses.create`) with the built-in
 **`web_search`** tool, accessed through the OpenAI SDK pointed at `https://api.x.ai/v1`.
 See `lib/grok.ts`.
->>>>>>> origin/lexgh-app
